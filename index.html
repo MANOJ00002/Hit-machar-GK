@@ -73,7 +73,7 @@ cursor:crosshair}
 }
 #charWrap{position:relative;width:56%;max-width:320px;aspect-ratio:1/1}
 #menuChar{position:absolute;inset:0;will-change:background-position;
-background-image:url('/assets/menu_character_photo2.png');
+background-image:url('./assetsmenu_character_photo2.png');
 background-size:300% 200%;background-position:0% 0%;filter:drop-shadow(0 6px 10px rgba(0,0,0,.18))}
 #bubble{position:absolute;top:10%;max-width:58%;background:#fff;border:3px solid #111;border-radius:16px;
 padding:1.2vh 1.6vh;font-family:'Bangers',cursive;font-size:clamp(12px,2.2vh,20px);letter-spacing:1px;line-height:1.25;
@@ -255,7 +255,7 @@ box-shadow:0 4px 14px rgba(0,0,0,0.06)}
   </div>
   
   <div id="mafiOv" class="ov hidden">
-    <img src="/assets/machar_mafi.webp" alt="Maaf" style="width:75%; max-width:320px; border-radius:16px; margin-bottom: 4vh; filter:drop-shadow(0 10px 20px rgba(0,0,0,0.5)); pointer-events:none;">
+    <img src="./assetsmachar_mafi.webp" alt="Maaf" style="width:75%; max-width:320px; border-radius:16px; margin-bottom: 4vh; filter:drop-shadow(0 10px 20px rgba(0,0,0,0.5)); pointer-events:none;">
     <div class="row">
       <button id="btnMaaf" class="btn red">Maaf Kia</button>
       <button id="btnMaroga" class="btn green">Abhi Maroga!</button>
@@ -276,14 +276,14 @@ const CONFIG={
 const O={x:CONFIG.LASER_X,y:CONFIG.LASER_Y};
 
 const URLS={
-  bed:'/assets/bed_sprite_photo2.png',
-  enemy:'/assets/machar_sprite.webp',
-  menu:'/assets/menu_character_photo2.png',
-  mafi:'/assets/machar_mafi.webp'
+  bed:'./assetsbed_sprite_photo2.png',
+  enemy:'./assetsmachar_sprite.webp',
+  menu:'./assetsmenu_character_photo2.png',
+  mafi:'./assetsmachar_mafi.webp'
 };
 const AUDIO_URLS={
-  main:'/assets/sounds_main.mp3',
-  machar:'/assets/sounds_machar.mp3'
+  main:'./assetssounds_main.mp3',
+  machar:'./assetssounds_machar.mp3'
 };
 
 const imgs={};
